@@ -11,7 +11,7 @@
 | Skazki_Babushki_Rimmy | Авторский проект сказок с редакционными материалами и инструментами проверки текстов. |
 | Skazki_artikles | Исследование тем для статей о сказках, их истории, персонажах и символике. |
 | Practice CD s02 | Проект для обработки записей встреч и подготовки материалов на основе расшифровок. |
-| [Luna 01](projects/luna-01/README.md) | Учебный кейс лендинга: бриф, дизайн, автономный сайт и навыки Codex. |
+| [Luna 01](projects/luna-01/README.md) | Учебный кейс лендинга · [Открыть сайт](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Sadlena95/Sadlena95/main/projects/luna-01/site/index.html) |
 
 ## С чем работаю
 
